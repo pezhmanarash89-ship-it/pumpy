@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">پمپ‌یار</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_lessons">آموزش‌ها</string>
+    <string name="nav_types">انواع پمپ</string>
+    <string name="nav_troubleshoot">عیب‌یابی</string>
+    <string name="nav_profile">پروفایل</string>
+    <string name="hero_subtitle">یادگیری حرفه‌ای، همیشه همراه شما</string>
+    <string name="hero_cta">شروع یادگیری</string>
+    <string name="hero_continue">ادامه یادگیری</string>
+    <string name="progress_title">پیشرفت آموزشی شما</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_bookmark">نشان‌کردن درس</string>
+    <string name="action_remove_bookmark">حذف نشان</string>
+    <string name="action_complete">تکمیل درس</string>
+    <string name="action_completed">تکمیل شده</string>
+    <string name="action_reset_progress">بازنشانی پیشرفت</string>
+    <string name="action_dark_mode">تغییر تم روشن و تاریک</string>
+    <string name="search_hint">جستجو در آموزش‌ها، عیب‌ها و محتوا...</string>
+    <string name="cd_hero_banner">تصویر پمپ سانتریفیوژ صنعتی در تأسیسات گاز</string>
+    <string name="cd_pump_diagram">تصویر فنی برش‌خورده پمپ</string>
+</resources>

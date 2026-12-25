@@ -1,0 +1,6 @@
+{
+  "name": "پمپ‌یار",
+  "description": "دانشنامه تخصصی پمپ‌های صنعت گاز با ۱۰ درس کاربردی، شبیه‌ساز منحنی عملکرد، محاسبات توان و کاویتاسیون، راهنمای عیب‌یابی و آزمون",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
